@@ -1,0 +1,232 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap');
+
+* {
+    margin: 0;
+    border: 0;
+}
+
+body {
+    background-color: rgb(253, 196, 89);
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.logo_gato  {
+    max-width: auto;
+    height: 350px;
+}
+
+h1 {
+    color: rgb(175, 105, 1);
+    font-family: "Kode Mono", monospace;
+    padding: 30px;
+    border: 15px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 10px;
+    text-align: center;
+    background-color: rgb(250, 215, 173);
+    margin: 40px 40px 40px 40px;
+    display:flex;
+    justify-content: center;
+}
+
+.critica p {
+    background-color:  rgb(250, 215, 173);
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+    color: rgb(110, 56, 5);
+    border: 5px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 15px;
+    text-align: left; 
+    margin: 20px 20px;
+    padding: 15px;
+}
+
+.critica img {
+    width: 50%; /*tamanho*/
+    height: auto; /*proporção*/
+    margin: auto;
+    border-radius: 40px;
+    padding: 20px 20px 20px 20px;
+    display: block;
+}
+
+.ambiente p {
+    background-color:  rgb(250, 215, 173);
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+    color: rgb(110, 56, 5);
+    border: 5px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 15px;
+    text-align: left; 
+    margin: 20px 20px;
+    padding: 15px;
+}
+
+.gatos {
+    width: 50%;
+    height: auto;
+    margin: auto;
+    border-radius: 40px;
+    padding: 20px 20px 20px 20px;
+    display: block;
+}
+
+.gato_stray p {
+    background-color:  rgb(250, 215, 173);
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+    color: rgb(110, 56, 5);
+    border: 5px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 15px;
+    text-align: left; 
+    margin: 20px 20px;
+    padding: 15px;
+}
+
+.barco {
+    width:50%;
+    height: auto;
+    margin: auto;
+    border-radius: 40px;
+    padding: 20px 20px 20px 20px;
+    display: block;
+}
+
+.fim p {
+    background-color:  rgb(250, 215, 173);
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+    color: rgb(110, 56, 5);
+    border: 5px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 15px;
+    text-align: left; 
+    margin: 20px 20px;
+    padding: 15px;
+}
+
+.gato_laranja {
+    width: 50%;
+    height: auto;
+    margin: auto;
+    border-radius: 40px;
+    padding: 20px 20px 20px 20px;
+    display: block;
+    margin: 0 auto;/* centraliza horizontalmente */
+    margin-bottom: 50px;/* adiciona espaço abaixo do gato */
+}
+
+.sticker {
+    width: 150px;
+    height: auto;
+    margin: auto;
+    border-radius: 40px;
+    display: block;
+}
+
+.sticker_invertido {
+    width: 150px;
+    height: auto;
+    margin: auto;
+    border-radius: 40px;
+    display: block;
+    transform: scaleX(-1);
+}
+
+.conclusao {
+    height: 90px;
+    font-size: 70px;
+    text-align: right;
+    margin-bottom: 25px;
+}    
+
+.botao {
+    font-family: "Kode Mono", monospace;
+    margin-left: 40%;
+    background-color:rgb(250, 215, 173);
+    color: rgb(179, 121, 35);
+    padding:15px;
+    border: 5px solid rgb(179, 121, 35);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: rgb(255, 200, 117);
+}
+
+footer.fim {
+  text-align: 50%;
+  padding-bottom: 60px;  /* espaço no fim da página */
+}
+
+.conclusao_fim p {
+    background-color:  rgb(250, 215, 173);
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+    color: rgb(110, 56, 5);
+    border: 5px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 15px;
+    text-align: left; 
+    margin: 20px 20px;
+    padding: 15px;
+}
+
+.gato_real {
+    width:50%;
+    height: auto;
+    margin: auto;
+    border-radius: 200px;
+    padding: 20px 20px 20px 20px;
+    display: block;
+}
+
+.footer p {
+    background-color:  rgb(250, 215, 173);
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+    color: rgb(110, 56, 5);
+    border: 5px solid;
+    border-color: rgb(179, 121, 35);
+    border-radius: 15px;
+    text-align: left; 
+    margin: 20px 20px;
+    padding: 15px;
+}
+
+.stray_mimindo {
+    width:50%;
+    height: auto;
+    margin: auto;
+    border-radius: 60px;
+    padding: 20px 20px 20px 20px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.botao_fim {
+    font-family: "Kode Mono", monospace;
+    margin-left: 40%;
+    background-color:rgb(250, 215, 173);
+    color: rgb(179, 121, 35);
+    padding:15px;
+    border: 5px solid rgb(179, 121, 35);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao_fim:hover {
+    background-color: rgb(255, 200, 117);
+}
